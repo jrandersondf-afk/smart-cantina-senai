@@ -1,0 +1,11 @@
+Verificações automatizadas de lógica - 26/11/2026
+Carrinho vazio bloqueado: PASSOU
+Total exato em centavos: PASSOU
+Carrinho limpo após confirmar: PASSOU
+Confirmação repetida bloqueada: PASSOU
+Limite de quantidade: PASSOU
+Remoção a zero: PASSOU
+Status segue ordem e não ultrapassa Retirado: PASSOU
+Número de pedido único: PASSOU
+Itens inválidos rejeitados: PASSOU
+Testes internos, não são fichas de caça de outros grupos.
