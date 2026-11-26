@@ -1,0 +1,8 @@
+6 relatos dos colegas tratados. Verificações de código:
+home funcional: OK
+cardapio interno: OK
+legendas distintas: OK
+nota removida: OK
+links midia: OK
+espaco slogan: OK
+Teste visual pendente. Dois relatos de navegação já estavam corrigidos na versão anterior.
